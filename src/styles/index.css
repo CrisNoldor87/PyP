@@ -120,7 +120,7 @@ body {
   min-height: 100%;
   background-color: var(--bg);
   color: var(--text);
-  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  font-family: 'Sora', system-ui, -apple-system, sans-serif;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
   transition: background-color 0.3s ease, color 0.3s ease;
@@ -149,30 +149,28 @@ body::before {
     linear-gradient(160deg, #e7ecf4 0%, #d4dce8 50%, #e1e6ef 100%);
 }
 
-/* Subtle futuristic precision grid */
+/* Subtle brushed metallic glass horizon sheen */
 body::after {
   content: '';
   position: fixed;
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  opacity: 0.26;
-  background-image:
-    linear-gradient(rgba(214, 224, 240, 0.08) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(214, 224, 240, 0.08) 1px, transparent 1px);
-  background-size: 56px 56px;
-  mask-image: radial-gradient(ellipse at center, black 35%, transparent 88%);
+  opacity: 0.32;
+  background:
+    linear-gradient(125deg, rgba(255, 255, 255, 0.08) 0%, transparent 32%, rgba(53, 232, 255, 0.06) 52%, transparent 74%),
+    radial-gradient(900px ellipse at 50% -10%, rgba(214, 224, 240, 0.14), transparent 60%);
 }
 
 [data-theme='light'] body::after {
-  opacity: 0.42;
-  background-image:
-    linear-gradient(rgba(40, 52, 74, 0.08) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(40, 52, 74, 0.08) 1px, transparent 1px);
+  opacity: 0.55;
+  background:
+    linear-gradient(125deg, rgba(255, 255, 255, 0.65) 0%, transparent 36%, rgba(0, 160, 210, 0.08) 56%, transparent 78%),
+    radial-gradient(900px ellipse at 50% -10%, rgba(255, 255, 255, 0.8), transparent 60%);
 }
 
 .mono {
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
   font-variant-numeric: tabular-nums;
 }
 
