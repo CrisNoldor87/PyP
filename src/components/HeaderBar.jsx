@@ -8,7 +8,7 @@ export function HeaderBar({ cities, selectedSlug, onSelectCity, theme, onToggleT
           <div className="brand-mark mono">PyP</div>
           <div className="brand-text">
             <h1>PyP Lounge</h1>
-            <span>Pico y Placa Colombia · Énfasis Pasto</span>
+            <span>Pico y Placa Colombia</span>
           </div>
         </div>
 
