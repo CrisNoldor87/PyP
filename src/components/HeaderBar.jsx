@@ -14,7 +14,7 @@ export function HeaderBar({ cities, selectedSlug, onSelectCity, theme, onToggleT
 
         <div className="header-actions">
           <label style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
-            <MapPin size={15} color="var(--accent)" />
+            <MapPin size={15} color="var(--neon-cyan)" />
             <select
               className="city-select"
               value={selectedSlug}
@@ -33,10 +33,10 @@ export function HeaderBar({ cities, selectedSlug, onSelectCity, theme, onToggleT
             type="button"
             className="icon-btn"
             onClick={onToggleTheme}
-            aria-label="Cambiar tema claro/oscuro"
-            title={theme === 'light' ? 'Activar modo Basalto' : 'Activar modo Pergamino'}
+            aria-label="Cambiar tema vidrio oscuro/plata"
+            title={theme === 'dark' ? 'Cambiar a Plata Esmerilado' : 'Cambiar a Negro Glass Neón'}
           >
-            {theme === 'light' ? <Moon size={17} /> : <Sun size={17} />}
+            {theme === 'dark' ? <Sun size={17} /> : <Moon size={17} />}
           </button>
         </div>
       </div>

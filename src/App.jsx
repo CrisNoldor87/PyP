@@ -12,7 +12,7 @@ import { CityDirectory } from './components/CityDirectory.jsx';
 import { PastoPhaseTwoTeaser } from './components/PastoPhaseTwoTeaser.jsx';
 
 export default function App() {
-  const [theme, setTheme] = useState(() => localStorage.getItem('pyp-theme') || 'light');
+  const [theme, setTheme] = useState(() => localStorage.getItem('pyp-theme') || 'dark');
   const [cities, setCities] = useState([]);
   const [selectedSlug, setSelectedSlug] = useState('pasto');
   const [detail, setDetail] = useState(null);

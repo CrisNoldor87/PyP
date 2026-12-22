@@ -46,7 +46,7 @@ export function CityDirectory({ cities = [], selectedSlug, onSelectCity }) {
             >
               <div style={{ display: 'flex', justifyContent: 'space-between', width: '100%' }}>
                 <strong style={{ fontSize: 15 }}>{city.name}</strong>
-                {city.isFeatured ? <Sparkles size={15} color="var(--accent)" /> : null}
+                {city.isFeatured ? <Sparkles size={15} color="var(--neon-cyan)" /> : null}
               </div>
               <span style={{ fontSize: 12, color: 'var(--text-secondary)' }}>
                 {city.department}

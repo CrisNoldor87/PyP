@@ -65,17 +65,7 @@ export function CityHeroCard({ city, today = [], now }) {
       </div>
 
       {primaryRule?.notes ? (
-        <div
-          style={{
-            display: 'flex',
-            gap: 10,
-            padding: '12px 14px',
-            borderRadius: 12,
-            background: 'var(--surface-muted)',
-            fontSize: 12.5,
-            color: 'var(--text-secondary)',
-          }}
-        >
+        <div className="hero-note">
           <ShieldAlert size={16} style={{ flexShrink: 0, marginTop: 1, color: 'var(--warn)' }} />
           <span>{primaryRule.notes}</span>
         </div>

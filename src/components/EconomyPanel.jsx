@@ -54,8 +54,9 @@ export function EconomyPanel({ economy }) {
                 <AreaChart data={trm.history} margin={{ top: 8, right: 8, left: 0, bottom: 0 }}>
                   <defs>
                     <linearGradient id="trmFill" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="5%" stopColor="#c84b31" stopOpacity={0.28} />
-                      <stop offset="95%" stopColor="#c84b31" stopOpacity={0} />
+                      <stop offset="5%" stopColor="#35e8ff" stopOpacity={0.34} />
+                      <stop offset="55%" stopColor="#9b6bff" stopOpacity={0.14} />
+                      <stop offset="95%" stopColor="#9b6bff" stopOpacity={0} />
                     </linearGradient>
                   </defs>
                   <XAxis
@@ -72,10 +73,12 @@ export function EconomyPanel({ economy }) {
                   />
                   <Tooltip
                     contentStyle={{
-                      background: 'var(--surface)',
-                      border: '1px solid var(--border)',
+                      background: 'rgba(12, 16, 24, 0.86)',
+                      backdropFilter: 'blur(14px)',
+                      border: '1px solid rgba(53, 232, 255, 0.4)',
                       borderRadius: 12,
                       fontSize: 12,
+                      color: '#eef2f8',
                     }}
                     formatter={(val) => [formatCop(val, 2), 'TRM']}
                     labelFormatter={(lbl) => `Fecha: ${lbl}`}
@@ -83,8 +86,8 @@ export function EconomyPanel({ economy }) {
                   <Area
                     type="monotone"
                     dataKey="value"
-                    stroke="#c84b31"
-                    strokeWidth={2.2}
+                    stroke="#35e8ff"
+                    strokeWidth={2.4}
                     fillOpacity={1}
                     fill="url(#trmFill)"
                   />
@@ -96,7 +99,7 @@ export function EconomyPanel({ economy }) {
                   height: '100%',
                   display: 'grid',
                   placeItems: 'center',
-                  border: '1px dashed var(--border)',
+                  border: '1px dashed var(--glass-border-strong)',
                   borderRadius: 14,
                   color: 'var(--text-muted)',
                   fontSize: 13,
