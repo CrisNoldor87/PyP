@@ -1,4 +1,11 @@
-const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:4000/api';
+function normalizeApiBase(rawUrl) {
+  const fallback = 'http://localhost:4000/api';
+  const cleaned = String(rawUrl || fallback).trim().replace(/\/+$/, '');
+  if (!cleaned) return fallback;
+  return cleaned.endsWith('/api') ? cleaned : `${cleaned}/api`;
+}
+
+const API_BASE = normalizeApiBase(import.meta.env.VITE_API_URL);
 
 async function request(path) {
   const response = await fetch(`${API_BASE}${path}`);
@@ -10,6 +17,7 @@ async function request(path) {
 }
 
 export const api = {
+  getBaseUrl: () => API_BASE,
   getCities: () => request('/cities'),
   getCityDetail: (slug) => request(`/cities/${encodeURIComponent(slug)}`),
   checkPlate: (slug, plate, vehicleType) =>
